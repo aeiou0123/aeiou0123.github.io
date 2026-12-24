@@ -143,7 +143,7 @@ lang: zh
   <!-- 核心课程 -->
   <div class="cv-section mb-4">
     <h4 class="border-bottom pb-2 font-weight-bold">核心课程与自修研读</h4>
-    <div class="mb-2"><strong>经济金融专业课：</strong>中级宏观经济学 (<strong>100</strong>)、会计学 (<strong>96</strong>)、中级微观经济学 (<strong>95</strong>)、金融学原理 (<strong>94</strong>)、金融市场学 (<strong>92</strong>)</div>
+    <div class="mb-2"><strong>经济金融专业课：</strong>中级宏观经济学 (<strong>100</strong>)、会计学 (<strong>96</strong>)、中级微观经济学 (<strong>95</strong>)、数理金融 (<strong>95</strong>)、金融学原理 (<strong>94</strong>)、金融市场学 (<strong>92</strong>)</div>
     <div class="mb-2"><strong>数学与统计基础：</strong>运筹学 (<strong>96</strong>)、高等代数与几何 II (<strong>93</strong>)、应用统计学 (<strong>93</strong>)、概率论与数理统计 (<strong>92</strong>)、大学物理 (<strong>90</strong>)、数学分析 (<strong>90/86</strong>)</div>
     <div class="mb-2"><strong>自修与进阶研读：</strong>机器学习、深度学习、强化学习、产业组织、计量经济学</div>
   </div>
