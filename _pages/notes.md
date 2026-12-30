@@ -79,7 +79,7 @@ details.course-card[open] summary.course-title::after {
     <ul>
       <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics.pdf' | relative_url }}" target="_blank">Mathematical Economics: Complete Volume (424 pages, PDF)</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Lectures.pdf' | relative_url }}" target="_blank">Lecture Notes (200 pages, PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Supplements.pdf' | relative_url }}" target="_blank">Supplements (245 pages, PDF)</a></li>
-      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">Review Pages (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Optimization-Methods.pdf' | relative_url }}" target="_blank">Optimization Methods (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">Review Pages (PDF)</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Course-Map.pdf' | relative_url }}" target="_blank">Course Map (PDF)</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Slide-Index.html' | relative_url }}" target="_blank">Slide Index (HTML)</a> · <a href="{{ '/files/Mathematical%20Economics/Symbol-Index.html' | relative_url }}" target="_blank">Notation and Term Index (HTML)</a></li>
     </ul>

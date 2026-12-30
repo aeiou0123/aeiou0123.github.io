@@ -78,7 +78,7 @@ details.course-card[open] summary.course-title::after {
     <ul>
       <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics.pdf' | relative_url }}" target="_blank">数理经济学合订本（424页，PDF）</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Lectures.pdf' | relative_url }}" target="_blank">课程讲义分册（200页，PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Supplements.pdf' | relative_url }}" target="_blank">补充专题分册（245页，PDF）</a></li>
-      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">复习页合集（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Optimization-Methods.pdf' | relative_url }}" target="_blank">优化方法速查（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">复习页合集（PDF）</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Course-Map.pdf' | relative_url }}" target="_blank">课程知识与习题索引（PDF）</a></li>
       <li><a href="{{ '/files/Mathematical%20Economics/Slide-Index.html' | relative_url }}" target="_blank">课件页码索引（HTML）</a> · <a href="{{ '/files/Mathematical%20Economics/Symbol-Index.html' | relative_url }}" target="_blank">符号与术语索引（HTML）</a></li>
     </ul>
