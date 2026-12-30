@@ -64,6 +64,113 @@ details.course-card[open] summary.course-title::after {
 }
 </style>
 
+<!-- Course: Mathematical Economics (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      数理经济学
+      <span class="course-meta">金禾经济研究中心 · 2026年秋 · 授课教师：胡琳老师</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>基于本课程资料整理的 AI 辅助学习材料。小测为整理复原版，不是官方原卷或官方答案。</p>
+    <h6>课程讲义与研读笔记</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics.pdf' | relative_url }}" target="_blank">数理经济学合订本（424页，PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Lectures.pdf' | relative_url }}" target="_blank">课程讲义分册（200页，PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Supplements.pdf' | relative_url }}" target="_blank">补充专题分册（245页，PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">复习页合集（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Optimization-Methods.pdf' | relative_url }}" target="_blank">优化方法速查（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Course-Map.pdf' | relative_url }}" target="_blank">课程知识与习题索引（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Slide-Index.html' | relative_url }}" target="_blank">课件页码索引（HTML）</a> · <a href="{{ '/files/Mathematical%20Economics/Symbol-Index.html' | relative_url }}" target="_blank">符号与术语索引（HTML）</a></li>
+    </ul>
+
+    <h6>平时作业与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-1.pdf' | relative_url }}" target="_blank">作业 1（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-1-Solutions.pdf' | relative_url }}" target="_blank">作业 1 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-2.pdf' | relative_url }}" target="_blank">作业 2（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-2-Solutions.pdf' | relative_url }}" target="_blank">作业 2 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-3.pdf' | relative_url }}" target="_blank">作业 3（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-3-Solutions.pdf' | relative_url }}" target="_blank">作业 3 详解（PDF）</a></li>
+    </ul>
+
+    <h6>课后习题与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Problem-Set-1.pdf' | relative_url }}" target="_blank">习题集 1（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Problem-Set-1-Solutions.pdf' | relative_url }}" target="_blank">习题集 1 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Problem-Set-2.pdf' | relative_url }}" target="_blank">习题集 2（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Problem-Set-2-Solutions.pdf' | relative_url }}" target="_blank">习题集 2 详解（PDF）</a></li>
+    </ul>
+
+    <h6>随堂小测与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quizzes-2026.pdf' | relative_url }}" target="_blank">三次小测整理汇总（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-1.pdf' | relative_url }}" target="_blank">小测 1（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-1-Solutions.pdf' | relative_url }}" target="_blank">小测 1 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-2.pdf' | relative_url }}" target="_blank">小测 2（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-2-Solutions.pdf' | relative_url }}" target="_blank">小测 2 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-3.pdf' | relative_url }}" target="_blank">小测 3（PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-3-Solutions.pdf' | relative_url }}" target="_blank">小测 3 详解（PDF）</a></li>
+    </ul>
+
+    <h6>综合习题集与解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics-Workbook.pdf' | relative_url }}" target="_blank">题解合订本（166页，PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Course-Problems.pdf' | relative_url }}" target="_blank">题册（94页，PDF）</a> · <a href="{{ '/files/Mathematical%20Economics/Worked-Solutions.pdf' | relative_url }}" target="_blank">英文详细解答（72页，PDF）</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Guide.pdf' | relative_url }}" target="_blank">题册使用说明（PDF）</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: International Trade (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      国际贸易学
+      <span class="course-meta">金禾经济研究中心 · 2026年秋 · 授课教师：成海涛老师</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>AI 辅助整理的练习题与详细题解。英文题解为已核实的最新版本；第1、2次中文题解为较早版本。</p>
+    <h6>平时作业与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_EN_Practice.pdf' | relative_url }}" target="_blank">作业 1（英文题目 PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_EN_Solutions.pdf' | relative_url }}" target="_blank">英文详解（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_CN_Practice.pdf' | relative_url }}" target="_blank">中文题目（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_CN_Solutions.pdf' | relative_url }}" target="_blank">中文详解（PDF）</a></li>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_EN_Practice.pdf' | relative_url }}" target="_blank">作业 2（英文题目 PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_EN_Solutions.pdf' | relative_url }}" target="_blank">英文详解（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_CN_Practice.pdf' | relative_url }}" target="_blank">中文题目（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_CN_Solutions.pdf' | relative_url }}" target="_blank">中文详解（PDF）</a></li>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_EN_Practice.pdf' | relative_url }}" target="_blank">作业 3（英文题目 PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_EN_Solutions.pdf' | relative_url }}" target="_blank">英文详解（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_CN_Practice.pdf' | relative_url }}" target="_blank">中文题目（PDF）</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_CN_Solutions.pdf' | relative_url }}" target="_blank">中文详解（PDF）</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: Economic Growth (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      经济增长
+      <span class="course-meta">金禾经济研究中心 · 2026年秋 · 授课教师：陈晓东老师</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>根据本课程整理的练习题与详细题解，AI 辅助编纂。</p>
+    <h6>平时作业与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_EN_Practice.pdf' | relative_url }}" target="_blank">作业（英文题目 PDF）</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_EN_Solutions.pdf' | relative_url }}" target="_blank">英文详解（PDF）</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_CN_Practice.pdf' | relative_url }}" target="_blank">中文题目（PDF）</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_CN_Solutions.pdf' | relative_url }}" target="_blank">中文详解（PDF）</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: Game Theory and Information Economics (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      博弈与信息
+      <span class="course-meta">金禾经济研究中心 · 2026年秋 · 授课教师：李迎雪老师</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>本课程习题及 AI 辅助整理的详细解答。</p>
+    <h6>平时作业与详细解答</h6>
+    <ul>
+      <li><a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS1_Practice_Blank.pdf' | relative_url }}" target="_blank">作业 1（题目 PDF）</a> · <a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS1_Detailed_Solutions.pdf' | relative_url }}" target="_blank">作业 1 详解（PDF）</a></li>
+      <li><a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS2_Practice_Blank.pdf' | relative_url }}" target="_blank">作业 2（题目 PDF）</a> · <a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS2_Detailed_Solutions.pdf' | relative_url }}" target="_blank">作业 2 详解（PDF）</a></li>
+    </ul>
+
+  </div>
+</details>
+
 <!-- Course 1 -->
 <details class="course-card">
   <summary class="course-title">

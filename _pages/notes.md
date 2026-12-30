@@ -65,6 +65,113 @@ details.course-card[open] summary.course-title::after {
 }
 </style>
 
+<!-- Course: Mathematical Economics (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      Mathematical Economics
+      <span class="course-meta">Jinhe Center for Economic Research · Fall 2026 · Taught by Prof. Lin Hu</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>AI-assisted study materials compiled from the course. The quiz documents are reconstructed study copies, not official examination papers or official solutions.</p>
+    <h6>Course Notes</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics.pdf' | relative_url }}" target="_blank">Mathematical Economics: Complete Volume (424 pages, PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Lectures.pdf' | relative_url }}" target="_blank">Lecture Notes (200 pages, PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Supplements.pdf' | relative_url }}" target="_blank">Supplements (245 pages, PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Review-Pages.pdf' | relative_url }}" target="_blank">Review Pages (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Optimization-Methods.pdf' | relative_url }}" target="_blank">Optimization Methods (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Course-Map.pdf' | relative_url }}" target="_blank">Course Map (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Slide-Index.html' | relative_url }}" target="_blank">Slide Index (HTML)</a> · <a href="{{ '/files/Mathematical%20Economics/Symbol-Index.html' | relative_url }}" target="_blank">Notation and Term Index (HTML)</a></li>
+    </ul>
+
+    <h6>Assignments &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-1.pdf' | relative_url }}" target="_blank">Assignment 1 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-1-Solutions.pdf' | relative_url }}" target="_blank">Assignment 1 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-2.pdf' | relative_url }}" target="_blank">Assignment 2 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-2-Solutions.pdf' | relative_url }}" target="_blank">Assignment 2 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Assignment-3.pdf' | relative_url }}" target="_blank">Assignment 3 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Assignment-3-Solutions.pdf' | relative_url }}" target="_blank">Assignment 3 Solutions (PDF)</a></li>
+    </ul>
+
+    <h6>Problem Sets &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Problem-Set-1.pdf' | relative_url }}" target="_blank">Problem Set 1 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Problem-Set-1-Solutions.pdf' | relative_url }}" target="_blank">Problem Set 1 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Problem-Set-2.pdf' | relative_url }}" target="_blank">Problem Set 2 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Problem-Set-2-Solutions.pdf' | relative_url }}" target="_blank">Problem Set 2 Solutions (PDF)</a></li>
+    </ul>
+
+    <h6>Quizzes &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quizzes-2026.pdf' | relative_url }}" target="_blank">All Three Quizzes (Reformatted, PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-1.pdf' | relative_url }}" target="_blank">Quiz 1 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-1-Solutions.pdf' | relative_url }}" target="_blank">Quiz 1 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-2.pdf' | relative_url }}" target="_blank">Quiz 2 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-2-Solutions.pdf' | relative_url }}" target="_blank">Quiz 2 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Quiz-3.pdf' | relative_url }}" target="_blank">Quiz 3 (PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Quiz-3-Solutions.pdf' | relative_url }}" target="_blank">Quiz 3 Solutions (PDF)</a></li>
+    </ul>
+
+    <h6>Workbook &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Mathematical%20Economics/Mathematical-Economics-Workbook.pdf' | relative_url }}" target="_blank">Combined Workbook and Solutions (166 pages, PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Course-Problems.pdf' | relative_url }}" target="_blank">Course Problems (94 pages, PDF)</a> · <a href="{{ '/files/Mathematical%20Economics/Worked-Solutions.pdf' | relative_url }}" target="_blank">Worked Solutions (72 pages, PDF)</a></li>
+      <li><a href="{{ '/files/Mathematical%20Economics/Guide.pdf' | relative_url }}" target="_blank">Workbook Guide (PDF)</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: International Trade (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      International Trade
+      <span class="course-meta">Jinhe Center for Economic Research · Fall 2026 · Taught by Prof. Haitao Cheng</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>AI-assisted practice copies and worked solutions. The English solutions are the latest verified copies; Chinese solutions for Assignments 1 and 2 are earlier editions.</p>
+    <h6>Assignments &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_EN_Practice.pdf' | relative_url }}" target="_blank">Assignment 1 (English, PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_EN_Solutions.pdf' | relative_url }}" target="_blank">English Solutions (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_CN_Practice.pdf' | relative_url }}" target="_blank">Chinese Problems (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment1_CN_Solutions.pdf' | relative_url }}" target="_blank">Chinese Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_EN_Practice.pdf' | relative_url }}" target="_blank">Assignment 2 (English, PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_EN_Solutions.pdf' | relative_url }}" target="_blank">English Solutions (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_CN_Practice.pdf' | relative_url }}" target="_blank">Chinese Problems (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment2_CN_Solutions.pdf' | relative_url }}" target="_blank">Chinese Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_EN_Practice.pdf' | relative_url }}" target="_blank">Assignment 3 (English, PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_EN_Solutions.pdf' | relative_url }}" target="_blank">English Solutions (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_CN_Practice.pdf' | relative_url }}" target="_blank">Chinese Problems (PDF)</a> · <a href="{{ '/files/International%20Trade/InternationalTrade_Assignment3_CN_Solutions.pdf' | relative_url }}" target="_blank">Chinese Solutions (PDF)</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: Economic Growth (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      Economic Growth
+      <span class="course-meta">Jinhe Center for Economic Research · Fall 2026 · Taught by Prof. Xiaodong Chen</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>AI-assisted study copies and worked solutions prepared for the course.</p>
+    <h6>Homework &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_EN_Practice.pdf' | relative_url }}" target="_blank">Assignment (English, PDF)</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_EN_Solutions.pdf' | relative_url }}" target="_blank">English Solutions (PDF)</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_CN_Practice.pdf' | relative_url }}" target="_blank">Chinese Problems (PDF)</a> · <a href="{{ '/files/Economic%20Growth/EconomicGrowth_2026_CN_Solutions.pdf' | relative_url }}" target="_blank">Chinese Solutions (PDF)</a></li>
+    </ul>
+
+  </div>
+</details>
+
+<!-- Course: Game Theory and Information Economics (Fall 2026) -->
+<details class="course-card">
+  <summary class="course-title">
+    <div>
+      Game Theory and Information Economics
+      <span class="course-meta">Jinhe Center for Economic Research · Fall 2026 · Taught by Prof. Yingxue Li</span>
+    </div>
+  </summary>
+  <div class="course-body">
+    <p>Course problem sets and AI-assisted worked solutions.</p>
+    <h6>Problem Sets &amp; Solutions</h6>
+    <ul>
+      <li><a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS1_Practice_Blank.pdf' | relative_url }}" target="_blank">Problem Set 1 (PDF)</a> · <a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS1_Detailed_Solutions.pdf' | relative_url }}" target="_blank">Problem Set 1 Solutions (PDF)</a></li>
+      <li><a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS2_Practice_Blank.pdf' | relative_url }}" target="_blank">Problem Set 2 (PDF)</a> · <a href="{{ '/files/Game%20Theory%20and%20Information%20Economics/PS2_Detailed_Solutions.pdf' | relative_url }}" target="_blank">Problem Set 2 Solutions (PDF)</a></li>
+    </ul>
+
+  </div>
+</details>
+
 <!-- Course 1 -->
 <details class="course-card">
   <summary class="course-title">
